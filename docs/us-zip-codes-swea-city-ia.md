@@ -1,0 +1,12 @@
+# Swea City, IA ZIP Code: 50590 (Map)
+
+> The ZIP code for Swea City, IA is 50590, in Kossuth County. 718 people live in it.
+
+## Key findings
+
+1. The ZIP code for Swea City, IA is 50590, in Kossuth County. 718 people live in it.
+2. What is the ZIP code for Swea City, IA? 50590.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/swea-city-ia](https://www.aptologia.com/us/zip-codes/swea-city-ia)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

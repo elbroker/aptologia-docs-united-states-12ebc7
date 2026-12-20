@@ -1,0 +1,13 @@
+# Apartments for Rent Near Newport News/Williamsburg Airport: 330
+
+> 330 rentals within 5 miles of Newport News/Williamsburg Airport in Newport News, VA. The typical rent is $1,663 a month; a 1-bedroom is $1,373. 8 in 10 ask…
+
+## Key findings
+
+1. How much is rent near Newport News/Williamsburg Airport? The typical rent within 5 miles is $1,663 a month, the median of 330 listings in December 2026.
+2. How close are these rentals to Newport News/Williamsburg Airport? The closest is 0.1 miles away and half of the ones shown are within 0.6 miles in a straight line, about a 12-minute walk.
+3. How much is a 1-bedroom near Newport News/Williamsburg Airport? $1,373 a month, the median of 78 one-bedroom rentals.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/near/newport-news-williamsburg-airport-va](https://www.aptologia.com/us/rent/near/newport-news-williamsburg-airport-va)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
